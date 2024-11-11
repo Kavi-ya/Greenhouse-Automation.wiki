@@ -1,4 +1,4 @@
-## 🌱 Greenhouse Automated System
+# 🌱 Greenhouse Automated System
 
 Welcome to the Greenhouse Automated System project! This system is designed to automate and optimize the environmental conditions of a greenhouse using real-time sensor data and remote control functionalities.
 
