@@ -25,14 +25,14 @@ Welcome to the Greenhouse Automated System project! This system is designed to a
   - Firebase for real-time data storage and synchronization  
   - Next Js for the web-based dashboard  
   - Firebase_ESP_Client library for ESP32-Firebase communication
+https://github.com/Kavi-ya/Greenhouse-1/blob/be2f35ea0af683b997e2607dd7e72a8d87ef6459/hardware/Final%20Project.jpg
 
 ## 📁 Project Structure
 
 ```
 Greenhouse_Automated_System/
 ├── src/                    # Source code for ESP32
-├── web dashboard/          # React project for web interface
-├── docs/                   # Documentation
+├── app/                    # React project for web interface
 ├── hardware/               # Circuit diagrams and hardware setup
 └── README.md               # Project overview
 ```
@@ -49,7 +49,7 @@ Greenhouse_Automated_System/
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/your-username/Greenhouse_Automated_System.git
+   git clone https://github.com/Kavi-ya/Greenhouse-1.git
    ```
 2. **Flash the ESP32:**
    - Open the `src` folder in Arduino IDE.
@@ -58,32 +58,28 @@ Greenhouse_Automated_System/
 
 3. **Run the Web Dashboard:**
    ```bash
-   cd web-dashboard
-   npm install
-   npm start
+   cd app name
+   npm run dev
+   npm run build
+   firebase  deploy   
    ```
 
-4. **Access the Dashboard:**  
+4. **Access the Local Web Dashboard:**  
    Open your browser and navigate to `http://localhost:3000`.
 
 ## 📖 Documentation
 
-For detailed setup instructions and system documentation, please refer to the [Docs folder](./docs).
+For detailed setup instructions and system documentation, if you want more details refer to my FireNext tutorial...
 
 ## 📄 License
 
-This project is licensed under the MIT License. See the [LICENSE](./LICENSE) file for details.
-
+This project is licensed under the MIT License.
 ## 🤝 Contributing
 
-We welcome contributions! Please read our [Contributing Guide](./CONTRIBUTING.md) to get started.
+We welcome contributions!
 
 ## 📞 Contact
 
 For questions or suggestions, feel free to reach out:  
 - **Email:** k.kavindusahan.s@gmail.com  
-- **GitHub:** [your-username](https://github.com/Kavi-ya
-![1 (1)](https://github.com/user-attachments/assets/aeab1cd1-6ac7-4c06-b094-91a9ff810ddc)
-![1 (2)](https://github.com/user-attachments/assets/274c9a5d-9f8e-470b-a73f-6c9044640096)
-)
-
+- **GitHub:** [Kavi-ya](https://github.com/Kavi-ya)
