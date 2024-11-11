@@ -25,7 +25,9 @@ Welcome to the Greenhouse Automated System project! This system is designed to a
   - Firebase for real-time data storage and synchronization  
   - Next Js for the web-based dashboard  
   - Firebase_ESP_Client library for ESP32-Firebase communication
-https://github.com/Kavi-ya/Greenhouse-1/blob/be2f35ea0af683b997e2607dd7e72a8d87ef6459/hardware/Final%20Project.jpg
+
+## 📷 Final Outcome
+![](https://github.com/Kavi-ya/Greenhouse-1/blob/be2f35ea0af683b997e2607dd7e72a8d87ef6459/hardware/Final%20Project.jpg)
 
 ## 📁 Project Structure
 
@@ -68,14 +70,12 @@ Greenhouse_Automated_System/
    Open your browser and navigate to `http://localhost:3000`.
 
 ## 📖 Documentation
-
 For detailed setup instructions and system documentation, if you want more details refer to my FireNext tutorial...
 
 ## 📄 License
-
 This project is licensed under the MIT License.
-## 🤝 Contributing
 
+## 🤝 Contributing
 We welcome contributions!
 
 ## 📞 Contact
