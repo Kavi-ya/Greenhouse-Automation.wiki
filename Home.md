@@ -1,4 +1,4 @@
-# 🌱 Greenhouse Automated System
+## 🌱 Greenhouse Automated System
 
 Welcome to the Greenhouse Automated System project! This system is designed to automate and optimize the environmental conditions of a greenhouse using real-time sensor data and remote control functionalities.
 
@@ -30,7 +30,6 @@ Welcome to the Greenhouse Automated System project! This system is designed to a
 ![](https://github.com/Kavi-ya/Greenhouse-1/blob/be2f35ea0af683b997e2607dd7e72a8d87ef6459/hardware/Final%20Project.jpg)
 
 ## 📁 Project Structure
-
 ```
 Greenhouse_Automated_System/
 ├── src/                    # Source code for ESP32
